@@ -34,5 +34,9 @@ When a more specific skill covers the format (`docstrings`, `pr-description`,
 `jira-ticket`, `github-issue`, `pr-review-response`), invoke that one; it pulls
 in `prose` itself.
 
+The `prose` skill ends with an AI-tells audit: word-choice patterns
+distilled from mastra-ai/mastra's ai-tells Vale style, in
+`agents/skills/prose/ai-tells.md`. Run it on every draft.
+
 Default to less. Pick the shortest form that carries the information, and cut
 any sentence you are unsure earns its place.

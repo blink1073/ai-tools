@@ -18,6 +18,16 @@ first, then apply whatever format-specific rules the calling skill adds.
 Draft directly, then review the result against every section below and fix
 what it missed before using the text.
 
+## AI-Tells Audit
+
+After the checklist, audit the draft's word choice against
+`ai-tells.md` (next to this file): patterns upstream docs teams lint
+for as markers of machine-drafted text. Search the draft for each
+pattern family, delete every hit or state the thing directly, and only
+then use the text. The audit is a search pass, not a vibe check: a
+clean audit means every pattern was looked for, not that the prose is
+good.
+
 ## Checklist
 
 Apply every item below to any prose you write. Read the draft back

@@ -48,6 +48,9 @@ changes.
 - `update.sh` mirrors skills and plugins with `rsync --delete` (deleting on the
   host deletes here too) and excludes `*evg*`/`*evergreen*` skills:
   work-machine-only, not for the public repo.
+- `agents/skills/prose/ai-tells.md` is a distilled snapshot of the
+  ai-tells Vale style in mastra-ai/mastra (`docs/styles/ai-tells`);
+  refresh it from upstream, don't hand-edit one side.
 
 ## Gotchas
 

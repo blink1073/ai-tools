@@ -71,6 +71,12 @@ confirm they pass, prepare the commit command.
 
 Write to `PLAN.md` in the repo root, no other file. Lead with the point.
 
+**REQUIRED SUB-SKILL:** `prose` governs the plan's prose: the goal,
+architecture, scope, and constraint lines. Invoke it before writing,
+audit against its `ai-tells.md`, then write `PLAN.md` once. Plan steps
+stay imperative; the prose rules apply to the sentences around them,
+not the command lines.
+
 ```markdown
 # [Feature Name] Implementation Plan
 
